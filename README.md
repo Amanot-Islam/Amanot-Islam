@@ -1,6 +1,6 @@
 <h1 align="center">Hi there 👋, I'm Md. Amanot Islam</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Md.+Amanot+Islam;Software Developer+%26+Website Designer;Tech+%26+UI UX Designer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there!+I+am+Md.+Amanot+Islam;Software+Developer+%26+Web+Designer;Tech+%26+UI%2FUX+Designer" alt="Typing SVG" />
 </p>
 <h3 align="center">Land Surveyor, Valuation Specialist & Tech Enthusiast</h3>
 
