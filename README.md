@@ -35,7 +35,7 @@
 A fitness tracking web application built with React and modern web technologies.
 
 <p align="left">
-  <a href="https://fit-log-app-self.vercel.app/" target="_blank">
+  <a href="https://amanot-islam.github.io/e-commerce/" target="_blank">
     <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 
