@@ -30,9 +30,9 @@
 
 ## 🚀 Featured Project
 
-### 🏋️ FitLog
+### E-commerce Site
 
-A fitness tracking web application built with React and modern web technologies.
+A e-commerce site.
 
 <p align="left">
   <a href="https://amanot-islam.github.io/e-commerce/" target="_blank">
@@ -49,7 +49,7 @@ A fitness tracking web application built with React and modern web technologies.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nafisa-israt" alt="Nafisa's GitHub Streak" />
+  <img src="https://amanot-islam.github.io" alt="Amanot GitHub Streak" />
 </p>
 
 ---
