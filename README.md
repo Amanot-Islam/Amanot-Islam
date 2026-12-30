@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<img width="1600" height="600" alt="Amanot Islam Banner" src="https://github.com/user-attachments/assets/b8207a72-6169-4178-8cb8-34cf6c5d2bff" />
+<img width="1600" height="600" alt="Amanot Islam Banner" src="https://github.com/f" />
 
 <h1 align="center">Hi 👋, I'm Amanot Islam</h1>
 
