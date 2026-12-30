@@ -49,7 +49,7 @@ A e-commerce site.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github.com/Amanot-Islam" alt="Amanot GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amanot-Islam" alt="Amanot-Islam GitHub Streak" />
 </p>
 
 ---
