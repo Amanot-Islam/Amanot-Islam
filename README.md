@@ -39,8 +39,8 @@ A fitness tracking web application built with React and modern web technologies.
     <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 
-  <a href="https://github.com/nafisa-israt/fit-log-app" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="(https://amanot-islam.github.io/e-commerce/)" target="_blank">
+   
   </a>
 </p>
 
