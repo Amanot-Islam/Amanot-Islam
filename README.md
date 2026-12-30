@@ -16,7 +16,7 @@
 - 💻 I’m improving my skills in **JavaScript & TypeScript**
 - 👯 I’m looking to collaborate on **Open Source Web Projects**
 - 🤝 I’m looking for help with **Full Stack Web Development**
-- 📫 How to reach me: **noranafisa0@gmail.com**
+- 📫 How to reach me: **amanotislam.abir@gmail.com**
 
 ---
 
@@ -57,7 +57,7 @@ A fitness tracking web application built with React and modern web technologies.
 ## 📫 Connect With Me
 
 <p align="left">
-  <a href="mailto:noranafisa0@gmail.com">
+  <a href="mailto:amanotislam.abir@gmail.comm">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
