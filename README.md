@@ -46,6 +46,20 @@ A e-commerce site.
   </a>
 </p>
 
+### Movie Site
+
+A movie site.
+
+<p align="left">
+  <a href="https://uiuxamanot.framer.website/movie-box" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+
+  <a href="(https://amanot-islam.github.io/e-commerce/)" target="_blank">
+   
+  </a>
+</p>
+
 ---
 
 ## 📊 GitHub Stats
