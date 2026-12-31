@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 <p align="center">
-  <img width="1600" height="600" alt="Md. Amanot Islam Banner" src="https://github.com/user-attachments/assets/YOUR-ASSET-ID" />
-</p>
+<img width="960" height="538" alt="Amanot" src="https://github.com/user-attachments/assets/3f6cc4d0-dfda-4da6-a5a2-f91d4d0fcda0" /> </p>
+
 
 <h1 align="center">Hi 👋, I'm Amanot Islam</h1>
 
